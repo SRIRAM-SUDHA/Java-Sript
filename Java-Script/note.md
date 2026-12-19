@@ -165,3 +165,12 @@ Property access is read only, but str[0] = "A" gives no error in "sloppy mode"
 
 
 
+An ASCII value is the numeric code (0–127 in standard 7-bit ASCII) a computer uses to represent a character, such as 65 for A or 97 for a. [1] (https://en.wikipedia.org/wiki/ASCII), [2] (https://realpython.com/ref/glossary/ascii/), [3] (https://www.youtube.com/watch?v=bf9nDbrfnEE&t=182)
+
+Key Ranges (Decimal)
+
+• Control codes: 0–31 and 127 (DEL) — e.g., 0 (NUL), 8 (BS), 9 (HT / Tab), 10 (LF / New line), 13 (CR)
+• Space & punctuation: 32 (space), 33 (!), 46 (.), 64 (@)
+• Digits 0–9: 48–57 (0 = 48, 9 = 57)
+• Uppercase A–Z: 65–90 (A = 65, Z = 90)
+• Lowercase a–z: 97–122 (a = 97, z = 122) — always `32` higher than the matching uppercase letter [1] 
